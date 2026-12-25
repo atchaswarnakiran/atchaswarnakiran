@@ -2,12 +2,7 @@
 
 > *“Good data answers the question. Good analysis checks it was the right one.”*
 
-## Contribution streak
 
-<p align="center">
-    <img src="owl.svg" alt="Streak owl" width="120">
-  <img src="https://streak-stats.demolab.com?user=atchaswarnakiran&background=0B2545&border=1D5FA7&ring=8EC5FF&fire=F4B942&currStreakNum=E6F1FF&sideNums=E6F1FF&currStreakLabel=8EC5FF&sideLabels=8EC5FF&dates=8EC5FF" alt="GitHub contribution streak" width="480">
-</p>
 
 ## Impact
 
