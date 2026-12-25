@@ -1,11 +1,11 @@
-<p align="center"><img src="assets/header.svg" alt="Bizarre, data and BI analyst in Dublin" width="100%"></p>
+<p align="center"><img src="header.svg" alt="Swarna Kiran Atcha, data and BI analyst in Dublin" width="100%"></p>
 
 > *“Good data answers the question. Good analysis checks it was the right one.”*
 
 ## Contribution streak
 
 <p align="center">
-  <img src="assets/owl.svg" alt="Streak owl" width="120">
+    <img src="owl.svg" alt="Streak owl" width="120">
   <img src="https://streak-stats.demolab.com?user=atchaswarnakiran&background=0B2545&border=1D5FA7&ring=8EC5FF&fire=F4B942&currStreakNum=E6F1FF&sideNums=E6F1FF&currStreakLabel=8EC5FF&sideLabels=8EC5FF&dates=8EC5FF" alt="GitHub contribution streak" width="480">
 </p>
 
@@ -29,7 +29,7 @@
 
 ## Journey
 
-<img src="assets/timeline.svg" alt="My education and experience timeline" width="100%">
+<img src="timeline.svg" alt="My education and experience timeline" width="100%">
 
 ## Links
 
